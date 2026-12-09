@@ -1,19 +1,60 @@
-### Hi, I'm Famul Kalam
+# Hi, I'm Famul Kalam
 
-MSc Business Analytics, University of Edinburgh Business School (2026). B.Tech Computer Science, VIT.
+**Credit Risk Modelling | Model Validation | Risk Analytics**
 
-I build and validate credit-risk and machine-learning models, with a focus on
-how well a model holds up, not just how high its headline score is. I'm looking
-for graduate roles in **credit risk, model validation and risk analytics** in the UK.
+MSc Business Analytics (Distinction), University of Edinburgh
+Business School — Academic Excellence Award.
+B.Tech Computer Science, VIT Vellore.
 
-**Selected projects**
+I develop and validate statistical and financial risk models,
+with a focus on calibration, financial materiality, robustness
+and reproducibility.
 
-- [ModelLedger](https://github.com/Famulkalam/modelledger): tamper-evident audit ledger for credit decisions (Ed25519-signed anchors), with Gini/KS/PSI and fairness monitoring and a PRA SS1/23-style evidence pack
-- [Credit risk PD model](https://github.com/Famulkalam/xgboost-shap-credit-risk): WoE logistic scorecard benchmark vs XGBoost challenger, Gini/KS/PSI/calibration, SHAP, and a validation note with limitations
-- [SmartDocFlow-X](https://github.com/Famulkalam/SmartDocFlow-X): GPT-4o document migration with deterministic checks that flag changed, missing or invented numbers
-- [RTIE](https://github.com/Famulkalam/RTIE): calibrated deep-learning fault detection on simulated thermal images, with ONNX export ([live demo](https://huggingface.co/spaces/famulkalam/RTIE))
-- [Adaptive LLM router](https://github.com/Famulkalam/adaptive-llm-router-nli): cost-aware prompt routing for NLI, benchmarked against a free local model
+Currently seeking opportunities in credit risk modelling,
+model validation and risk analytics in the UK.
 
-**Tools:** Python (pandas, scikit-learn, XGBoost, PyTorch), SQL, Power BI, Git
+## Featured Project
 
-[LinkedIn](https://www.linkedin.com/in/famulkalam)
+### [IFRS 9 Expected Credit Loss Engine](https://github.com/Famulkalam/ifrs9-ecl-portfolio)
+
+End-to-end illustrative impairment modelling and validation
+framework integrating lifetime competing-risk PD, SICR,
+contractual EAD, recovery-based LGD and scenario-weighted ECL.
+
+| Historical research scope | Scale |
+| :--- | ---: |
+| Development-eligible loans | 2.25M+ |
+| Reporting exposures | 907,904 |
+| Outstanding principal | $9.51bn |
+| Independent numerical comparisons | 36.3M |
+| Integrated ECL specifications | 32 |
+| Automated research tests | 581 |
+
+The linked repository provides an independently executable
+synthetic edition with 66 regression tests, 22 financial
+specifications, financial dashboards and technical documentation.
+The full historical research is maintained separately.
+
+## Credit Risk & Model Governance
+
+- **[ModelLedger](https://github.com/Famulkalam/modelledger)** — Tamper-evident credit decision audit trails, signed anchors, performance and fairness monitoring, and model-risk evidence reporting.
+- **[Credit Risk PD Modelling](https://github.com/Famulkalam/xgboost-shap-credit-risk)** — WoE logistic scorecard benchmark, XGBoost challenger, SHAP explainability, calibration and model stability assessment.
+
+## Additional Applied Machine Learning Projects
+
+- **[ScamDefy](https://github.com/Famulkalam/ScamDefy-robust-llm-framework)** — SMS scam classification and adversarial robustness testing.
+- **[SmartDocFlow-X](https://github.com/Famulkalam/SmartDocFlow-X)** — AI-assisted document migration with deterministic numerical integrity checks.
+- **[RTIE](https://github.com/Famulkalam/RTIE)** — Calibrated thermal fault detection using deep learning and physics-based features.
+- **[Adaptive LLM Router](https://github.com/Famulkalam/adaptive-llm-router-nli)** — Cost-aware prompt routing and model benchmarking.
+
+## Technical Skills
+
+**Credit Risk:** PD, EAD, LGD, ECL, SICR, survival analysis,
+competing risks, calibration, stress testing and model validation.
+
+**Programming & Analytics:** Python, SQL, pandas, NumPy,
+scikit-learn, XGBoost, PyTorch, Power BI and Git.
+
+## Connect
+
+London, United Kingdom · [LinkedIn](https://www.linkedin.com/in/famulkalam)
