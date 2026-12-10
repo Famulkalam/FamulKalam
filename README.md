@@ -10,7 +10,7 @@ I develop financial modelling, risk analytics and operational intelligence syste
 
 My work focuses on financial accuracy, model reliability, operational efficiency, reproducibility and the commercial implications of analytical decisions.
 
-Currently exploring opportunities in financial analytics, credit risk, model validation and financial operations across the UK.
+Currently exploring opportunities in financial analytics, credit risk , data analytics , model validation and financial operations across the UK.
 
 ---
 
